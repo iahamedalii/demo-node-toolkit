@@ -1,0 +1,9 @@
+{
+  "name": "demo-node-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 20 utility library (AI Coding Harness Demo #2)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
